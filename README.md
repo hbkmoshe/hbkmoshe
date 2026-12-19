@@ -29,6 +29,11 @@ I'm a network and security engineer with 5+ years keeping large, multi-site netw
 
 **HBK NetOps.** A dashboard I built that scans every VLAN each night, compares what it finds to a knowledge base, and flags new devices and drift so nothing changes unnoticed.
 
+<p align="center">
+<a href="https://github.com/hbkmoshe/homelab-journey"><img src="https://github.com/hbkmoshe/homelab-journey/raw/main/docs/images/netops-dashboard.png" alt="HBK NetOps dashboard: live topology, security posture, device inventory and change log" width="100%"></a>
+<br><sub>Live topology, security posture, device inventory and change log. Sensitive details blurred.</sub>
+</p>
+
 **Studying for CCNP ENCOR** with routing labs, and practising security work in an isolated cyber range.
 
 ## How I work
