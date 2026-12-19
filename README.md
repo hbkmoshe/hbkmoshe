@@ -1,11 +1,12 @@
 # Moshe Mitchell
 
 **Network & Security Engineer | Python/Ansible Automation | USAF**
+
 CCNA · Security+ · CySA+ · B.S. IT · Active TS/SCI
 
 ## About
 
-I have spent 5 years supporting DoD enterprise networks in classified and unclassified environments. I build and secure Cisco networks, DMVPN/IPsec connectivity and STIG-hardened infrastructure, and I automate the repetitive parts. I am moving into project management in 2027 and building toward technical program management in cleared environments.
+I have spent 5 years supporting DoD enterprise networks in classified and unclassified environments. I build and secure Cisco networks, DMVPN/IPsec connectivity and STIG-hardened infrastructure, and I automate the repetitive parts.
 
 ## What I'm building
 
